@@ -1,3 +1,4 @@
-/build/
-/cmake-build*/
-/.cache/
+build/
+cmake-build-*/
+.cache/
+*.o
